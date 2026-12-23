@@ -1,0 +1,372 @@
+/*
+Theme: Tugak Suite — spoločné rozhranie rodiny (light / rose / dark).
+Dizajnové tokeny žijú výhradne v blokoch .tugak-screen nižšie (tugak-settings/design/tokens.json);
+mimo nich žiadne pevné farby. Triedy prefix tugak- (spoločné pre rodinu).
+Author: Amarantine
+*/
+
+.tugak-screen {
+	--tugak-bg: #f5f3ee;
+	--tugak-card: #ffffff;
+	--tugak-text: #1b2234;
+	--tugak-muted: #667089;
+	--tugak-border: #e3dfd3;
+	--tugak-accent: #1f3a6e;
+	--tugak-accent-text: #ffffff;
+	--tugak-soft: #eef1f8;
+	--tugak-ok: #1c8a5a;
+	--tugak-warn: #b7791f;
+	--tugak-bad: #c0392b;
+	--tugak-link: #1f3a6e;
+	--tugak-hero-bg: #070b14;
+	--tugak-hero-border: rgba(207, 192, 160, .28);
+	--tugak-hero-logo: #cfc0a0;
+	--tugak-hero-tagline: #9db4e8;
+	--tugak-hero-ver-bg: rgba(157, 180, 232, .14);
+	--tugak-hero-ver-text: #9db4e8;
+	--tugak-hero-ver-border: rgba(157, 180, 232, .3);
+	--tugak-shadow: 0 1px 2px rgba(15, 22, 38, .06), 0 8px 24px rgba(15, 22, 38, .06);
+	--tugak-focus: 0 0 0 3px rgba(157, 180, 232, .25);
+	--tugak-veil: rgba(8, 12, 24, .55);
+
+	font-size: 14px;
+	line-height: 1.5;
+	color: var(--tugak-text);
+	background: var(--tugak-bg);
+	padding: 22px;
+	border-radius: 18px;
+}
+
+.tugak-screen[data-theme="rose"] {
+	--tugak-bg: #e6e9ef;
+	--tugak-card: #eff1f5;
+	--tugak-text: #4c4f69;
+	--tugak-muted: #6c6f85;
+	--tugak-border: #ccd0da;
+	--tugak-accent: #8839ef;
+	--tugak-accent-text: #eff1f5;
+	--tugak-soft: #e6e9ef;
+	--tugak-ok: #40a02b;
+	--tugak-warn: #df8e1d;
+	--tugak-bad: #d20f39;
+	--tugak-link: #1e66f5;
+	--tugak-hero-bg: #eff1f5;
+	--tugak-hero-border: rgba(234, 118, 203, .5);
+	--tugak-hero-logo: #8839ef;
+	--tugak-hero-tagline: #1e66f5;
+	--tugak-hero-ver-bg: rgba(234, 118, 203, .14);
+	--tugak-hero-ver-text: #8839ef;
+	--tugak-hero-ver-border: rgba(234, 118, 203, .45);
+	--tugak-shadow: 0 1px 2px rgba(76, 79, 105, .08), 0 8px 24px rgba(136, 57, 239, .08);
+}
+
+.tugak-screen[data-theme="dark"] {
+	--tugak-bg: #1e1e2e;
+	--tugak-card: #181825;
+	--tugak-text: #cdd6f4;
+	--tugak-muted: #a6adc8;
+	--tugak-border: #313244;
+	--tugak-accent: #cba6f7;
+	--tugak-accent-text: #11111b;
+	--tugak-soft: #313244;
+	--tugak-ok: #a6e3a1;
+	--tugak-warn: #f9e2af;
+	--tugak-bad: #f38ba8;
+	--tugak-link: #b4befe;
+	--tugak-hero-bg: #11111b;
+	--tugak-hero-border: rgba(180, 190, 254, .3);
+	--tugak-hero-logo: #cba6f7;
+	--tugak-hero-tagline: #89b4fa;
+	--tugak-hero-ver-bg: rgba(137, 180, 250, .14);
+	--tugak-hero-ver-text: #89b4fa;
+	--tugak-hero-ver-border: rgba(137, 180, 250, .3);
+	--tugak-shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 8px 24px rgba(0, 0, 0, .3);
+	color-scheme: dark;
+}
+
+/* „Podľa systému“: tmavé zariadenie dostane tmavú tému (rovnaké hodnoty ako vyššie). */
+@media (prefers-color-scheme: dark) {
+	.tugak-screen[data-theme="auto"] {
+		--tugak-bg: #1e1e2e;
+		--tugak-card: #181825;
+		--tugak-text: #cdd6f4;
+		--tugak-muted: #a6adc8;
+		--tugak-border: #313244;
+		--tugak-accent: #cba6f7;
+		--tugak-accent-text: #11111b;
+		--tugak-soft: #313244;
+		--tugak-ok: #a6e3a1;
+		--tugak-warn: #f9e2af;
+		--tugak-bad: #f38ba8;
+		--tugak-link: #b4befe;
+		--tugak-hero-bg: #11111b;
+		--tugak-hero-border: rgba(180, 190, 254, .3);
+		--tugak-hero-logo: #cba6f7;
+		--tugak-hero-tagline: #89b4fa;
+		--tugak-hero-ver-bg: rgba(137, 180, 250, .14);
+		--tugak-hero-ver-text: #89b4fa;
+		--tugak-hero-ver-border: rgba(137, 180, 250, .3);
+		--tugak-shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 8px 24px rgba(0, 0, 0, .3);
+		color-scheme: dark;
+	}
+}
+
+/* Odkazy (tlačidlá majú vlastnú farbu, nikdy nededia farbu odkazu). */
+.tugak-screen a {
+	color: var(--tugak-link);
+}
+
+/* WordPress admin má vlastnú farbu nadpisov — tá v tmavej téme nečitateľná. */
+.tugak-screen h1,
+.tugak-screen h2,
+.tugak-screen h3 {
+	color: inherit;
+}
+
+/* Hrdina. */
+.tugak-hero {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	background: var(--tugak-hero-bg);
+	border: 1px solid var(--tugak-hero-border);
+	border-radius: 14px;
+	padding: 20px 24px;
+	margin: 0 0 18px;
+}
+.tugak-hero__logo {
+	font: 11px/1.15 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	color: var(--tugak-hero-logo);
+	margin: 0;
+	overflow-x: auto;
+}
+.tugak-hero__heading h1 {
+	margin: 0;
+	font-size: 16px;
+	color: var(--tugak-hero-logo);
+}
+.tugak-hero__tagline {
+	margin: 2px 0 0;
+	font-size: 12px;
+	color: var(--tugak-hero-tagline);
+}
+.tugak-hero__ver {
+	margin-left: auto;
+	flex: 0 0 auto;
+	font-size: 12px;
+	border-radius: 999px;
+	padding: 4px 10px;
+	background: var(--tugak-hero-ver-bg);
+	border: 1px solid var(--tugak-hero-ver-border);
+	color: var(--tugak-hero-ver-text);
+	white-space: nowrap;
+}
+
+/* Lišta s prepínačmi. */
+.tugak-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px 18px;
+	margin: 0 0 18px;
+}
+.tugak-sort {
+	margin: 0;
+	font-size: 12px;
+}
+.tugak-lang {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+}
+.tugak-lang label {
+	font-size: 12px;
+	color: var(--tugak-muted);
+}
+.tugak-lang select {
+	background: var(--tugak-card);
+	color: var(--tugak-text);
+	border: 1px solid var(--tugak-border);
+	border-radius: 10px;
+	padding: 6px 10px;
+	min-height: 34px;
+	font-size: 13px;
+}
+
+/* Mriežka kariet. */
+.tugak-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 18px;
+}
+.tugak-card {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	background: var(--tugak-card);
+	border: 1px solid var(--tugak-border);
+	border-radius: 14px;
+	padding: 20px 22px;
+	box-shadow: var(--tugak-shadow);
+}
+.tugak-card--inactive {
+	opacity: .55;
+}
+.tugak-card__name {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	font-size: 16px;
+}
+.tugak-card__pro,
+.tugak-card__planned {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	border-radius: 999px;
+	padding: 2px 8px;
+	border: 1px solid var(--tugak-border);
+	color: var(--tugak-muted);
+	white-space: nowrap;
+}
+.tugak-card__pro {
+	background: var(--tugak-accent);
+	border-color: var(--tugak-accent);
+	color: var(--tugak-accent-text);
+}
+.tugak-card__desc {
+	margin: 0;
+	font-size: 12px;
+	color: var(--tugak-muted);
+}
+.tugak-card__ver {
+	align-self: flex-start;
+	font-size: 12px;
+	border-radius: 999px;
+	padding: 2px 10px;
+	background: var(--tugak-soft);
+	border: 1px solid var(--tugak-border);
+	color: var(--tugak-muted);
+}
+.tugak-badge--update {
+	align-self: flex-start;
+	font-size: 12px;
+	font-weight: 600;
+	border-radius: 999px;
+	padding: 2px 10px;
+	border: 1px solid var(--tugak-warn);
+	color: var(--tugak-warn);
+	text-decoration: none;
+}
+a.tugak-badge--update {
+	color: var(--tugak-warn);
+}
+
+/* Akcie a tlačidlá. */
+.tugak-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: auto;
+	padding-top: 6px;
+}
+.tugak-btn {
+	display: inline-block;
+	background: var(--tugak-card);
+	border: 1px solid var(--tugak-border);
+	border-radius: 10px;
+	padding: 10px 18px;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+}
+a.tugak-btn,
+a.tugak-btn--primary,
+a.tugak-btn--danger {
+	text-decoration: none;
+}
+a.tugak-btn {
+	color: var(--tugak-text);
+}
+.tugak-btn--primary {
+	background: var(--tugak-accent);
+	border-color: var(--tugak-accent);
+	color: var(--tugak-accent-text);
+}
+a.tugak-btn--primary {
+	color: var(--tugak-accent-text);
+}
+.tugak-btn--danger {
+	color: var(--tugak-bad);
+	border-color: var(--tugak-bad);
+}
+a.tugak-btn--danger {
+	color: var(--tugak-bad);
+}
+.tugak-btn--small {
+	padding: 6px 12px;
+	font-size: 12px;
+}
+.tugak-btn:focus-visible,
+.tugak-lang select:focus-visible {
+	outline: none;
+	box-shadow: var(--tugak-focus);
+}
+
+/* Päta. */
+.tugak-suite-footer {
+	margin-top: 18px;
+	font-size: 12px;
+	color: var(--tugak-muted);
+}
+.tugak-suite-footer p {
+	margin: 0;
+}
+
+/* Modálne okno (CSS :target — bez JavaScriptu). */
+.tugak-modal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background: var(--tugak-veil);
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+.tugak-modal:target {
+	display: flex;
+}
+.tugak-modal__box {
+	background: var(--tugak-card);
+	color: var(--tugak-text);
+	border: 1px solid var(--tugak-border);
+	border-radius: 16px;
+	box-shadow: var(--tugak-shadow);
+	max-width: 480px;
+	padding: 20px 22px;
+	transition: transform .15s ease-out, opacity .15s ease-out;
+}
+.tugak-modal__title {
+	margin: 0 0 8px;
+	font-size: 17px;
+	font-weight: 600;
+}
+.tugak-modal__text {
+	margin: 0 0 16px;
+	font-size: 13px;
+	color: var(--tugak-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tugak-modal__box {
+		transition: none;
+	}
+}

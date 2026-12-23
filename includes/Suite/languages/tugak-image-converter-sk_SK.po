@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Tugak Suite 1.0.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Tugak SEO"
+msgstr "Tugak SEO"
+
+msgid "Titles, schema, sitemaps, redirects and 404 monitoring."
+msgstr "Titulky, schéma, sitemapy, presmerovania a monitorovanie 404."
+
+msgid "Tugak Image Converter"
+msgstr "Tugak Image Converter"
+
+msgid "Convert JPG and PNG images to WebP."
+msgstr "Konverzia obrázkov JPG a PNG do WebP."
+
+msgid "Tugak Slider"
+msgstr "Tugak Slider"
+
+msgid "Responsive slider with swipe and dot navigation."
+msgstr "Responzívny slider s posúvaním prstom a bodkovou navigáciou."
+
+msgid "Tugak SEO Pro"
+msgstr "Tugak SEO Pro"
+
+msgid "Advanced SEO tools for professionals."
+msgstr "Pokročilé nástroje SEO pre profesionálov."
+
+msgid "Tugak Font Converter"
+msgstr "Tugak Font Converter"
+
+msgid "Convert fonts to WOFF2 and upload them safely."
+msgstr "Konverzia fontov na WOFF2 a ich bezpečné nahrávanie."
+
+msgid "Tugak Cursor"
+msgstr "Tugak Cursor"
+
+msgid "Custom cursor with shapes, images and filters."
+msgstr "Vlastný kurzor s tvarmi, obrázkami a filtrami."
+
+msgid "Tugak Posts"
+msgstr "Tugak Posts"
+
+msgid "Editorial list of posts with a shortcode."
+msgstr "Redakčný zoznam článkov cez shortcode."
+
+msgid "Tugak Posts Pro"
+msgstr "Tugak Posts Pro"
+
+msgid "More layout and appearance options for Tugak Posts."
+msgstr "Ďalšie možnosti rozloženia a vzhľadu pre Tugak Posts."
+
+msgid "Tugak Ticker"
+msgstr "Tugak Ticker"
+
+msgid "News ticker from your posts and RSS feeds."
+msgstr "Pás noviniek z vašich článkov a RSS kanálov."
+
+msgid "Tugak Safe SVG"
+msgstr "Tugak Safe SVG"
+
+msgid "Safe SVG uploads with sanitizing."
+msgstr "Bezpečné nahrávanie SVG s čistením."
+
+msgid "Tugak Newsletter"
+msgstr "Tugak Newsletter"
+
+msgid "Signup forms, double opt-in and an email editor."
+msgstr "Prihlasovacie formuláre, potvrdenie odberu e-mailom a editor e-mailov."
+
+msgid "Tugak Speed"
+msgstr "Tugak Speed"
+
+msgid "Loads the main picture of the front page first and leaves off-screen pictures for later."
+msgstr "Hlavný obrázok úvodnej stránky načíta prednostne a obrázky mimo obrazovky nechá na neskôr."
+
+msgid "Tugak Debug Log"
+msgstr "Tugak Debug Log"
+
+msgid "Read, search, download and empty debug.log without FTP."
+msgstr "Čítanie, hľadanie, stiahnutie a vyprázdnenie debug.log bez FTP."
+
+msgid "Media manager"
+msgstr "Správca médií"
+
+msgid "Media library tools for editors."
+msgstr "Nástroje knižnice médií pre redaktorov."
+
+msgid "Tugak"
+msgstr "Tugak"
+
+msgid "Tugak Suite"
+msgstr "Tugak Suite"
+
+msgid "Overview"
+msgstr "Prehľad"
+
+msgid "You do not have permission to view this page."
+msgstr "Na zobrazenie tejto stránky nemáte oprávnenie."
+
+msgid "Sort alphabetically"
+msgstr "Zoradiť abecedne"
+
+msgid "Sort by name length"
+msgstr "Zoradiť podľa dĺžky názvu"
+
+msgid "One admin for the whole family."
+msgstr "Jedna správa pre celú rodinu."
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Web: %1$s · Bug reports: %2$s"
+msgstr "Web: %1$s · Hlásenie chýb: %2$s"
+
+msgid "Planned"
+msgstr "Plánované"
+
+msgid "Update available"
+msgstr "Dostupná aktualizácia"
+
+msgid "Open"
+msgstr "Otvoriť"
+
+msgid "Deactivate"
+msgstr "Deaktivovať"
+
+msgid "Activate"
+msgstr "Aktivovať"
+
+msgid "Uninstall"
+msgstr "Odinštalovať"
+
+msgid "Install from WordPress.org"
+msgstr "Nainštalovať z WordPress.org"
+
+msgid "View on WordPress.org"
+msgstr "Zobraziť na WordPress.org"
+
+msgid "Get Pro"
+msgstr "Získať Pro"
+
+msgid "Details"
+msgstr "Detaily"
+
+msgid "Uninstall %s?"
+msgstr "Odinštalovať plugin %s?"
+
+msgid "The plugin files will be removed from the website. The plugin decides which of its settings and data go with them. WordPress will ask you to confirm once more."
+msgstr "Súbory pluginu sa z webu odstránia. O tom, ktoré nastavenia a dáta sa zmažú s nimi, rozhoduje samotný plugin. WordPress si vyžiada ešte vlastné potvrdenie."
+
+msgid "The plugin files will be removed from the whole network. Every site decides by its own choice whether its plugin data goes too."
+msgstr "Súbory pluginu sa odstránia z celej siete webov. Každý web rozhoduje sám svojou voľbou, či sa zmažú aj jeho údaje pluginu."
+
+msgid "The plugin files will be removed from the website and its data will be deleted for good."
+msgstr "Súbory pluginu sa z webu odstránia a jeho údaje sa natrvalo zmažú."
+
+msgid "The plugin files will be removed from the website. Its data stays and a new installation finds it."
+msgstr "Súbory pluginu sa z webu odstránia. Údaje pluginu ostanú a nová inštalácia ich nájde."
+
+msgid "WordPress will ask you to confirm once more and will write that the data is deleted too. It says so about every plugin that cleans up after itself; the choice in the plugin settings applies."
+msgstr "WordPress si vyžiada ešte vlastné potvrdenie a napíše, že zmaže aj údaje. Píše to pri každom plugine, ktorý po sebe upratuje; platí voľba v nastaveniach pluginu."
+
+msgid "To change this, activate the plugin and open the card Plugin data in its settings."
+msgstr "Zmeníte to v nastaveniach pluginu na karte Údaje pluginu. Najprv ho aktivujte."
+
+msgid "Continue"
+msgstr "Pokračovať"
+
+msgid "Cancel"
+msgstr "Zrušiť"

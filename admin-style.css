@@ -1,0 +1,202 @@
+/* Tugak Image Converter – rozhranie (svetlá + tmavá téma) */
+.tgi-wrap { max-width: 1040px; margin: 20px 20px 40px 2px; }
+
+.tgi-app {
+    --bg: #f5f3ee; --card: #ffffff; --text: #1b2234; --muted: #667089; --border: #e3dfd3;
+    --accent: #1f3a6e; --accent-text: #ffffff; --accent2: #cfc0a0; --soft: #eef1f8;
+    --ok: #1c8a5a; --warn: #b7791f; --warn-bg: #fff6e0; --bad: #c0392b; --bad-bg: #fdecea;
+    --log-bg: #0b1020; --log-text: #9fe3b6; --shadow: 0 1px 2px rgba(15,22,38,.06), 0 8px 24px rgba(15,22,38,.06);
+    background: var(--bg); color: var(--text); border-radius: 18px; padding: 22px;
+    font-size: 14px; line-height: 1.5;
+}
+.tgi-app[data-theme="dark"] {
+    --bg: #070b14; --card: #0f1626; --text: #e8e4d8; --muted: #93a0bd; --border: #1d2740;
+    --accent: #cfc0a0; --accent-text: #070b14; --accent2: #9db4e8; --soft: #141d33;
+    --ok: #55d6a0; --warn: #f0b849; --warn-bg: #2a2210; --bad: #ff7b6e; --bad-bg: #2d1513;
+    --log-bg: #060912; --log-text: #9fe3b6; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+}
+.tgi-app *, .tgi-app *::before, .tgi-app *::after { box-sizing: border-box; }
+.tgi-app h2 { margin: 0 0 14px; font-size: 16px; color: var(--text); }
+.tgi-app h3 { margin: 18px 0 4px; font-size: 13px; color: var(--text); }
+.tgi-app p { margin: 0 0 10px; }
+
+/* hlavička */
+.tgi-hero {
+    position: relative; background: #070b14; border: 1px solid rgba(207,192,160,.28);
+    border-radius: 14px; padding: 20px 24px; margin-bottom: 18px; overflow: hidden; box-shadow: var(--shadow);
+}
+.tgi-ascii {
+    margin: 0 0 10px; padding: 0; background: none; border: 0; color: #cfc0a0;
+    font: 11px/1.15 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-x: auto; white-space: pre;
+}
+.tgi-tagline { margin: 0; color: #9db4e8; }
+.tgi-ver {
+    position: absolute; top: 16px; right: 18px; background: rgba(157,180,232,.14); color: #9db4e8;
+    border: 1px solid rgba(157,180,232,.3); border-radius: 999px; padding: 2px 10px; font-size: 12px;
+}
+
+/* záložky */
+.tgi-tabs { display: flex; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+.tgi-tab {
+    appearance: none; border: 1px solid var(--border); background: var(--card); color: var(--muted);
+    padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 600;
+    transition: all .15s;
+}
+.tgi-tab:hover { color: var(--text); border-color: var(--accent2); }
+.tgi-tabs-right { margin-left: auto; display: flex; padding-left: 18px; border-left: 1px solid var(--border, rgba(127,127,127,.35)); }
+.tgi-tab-about { background: transparent; border-style: dashed; }
+.tgi-tab-dups { }
+.tgi-dup-group { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--border, rgba(127,127,127,.25)); }
+.tgi-dup-group:last-child { border-bottom: 0; }
+.tgi-dup-group ul { margin: 0; padding: 0; list-style: none; }
+.tgi-dup-group li { margin: 2px 0; word-break: break-all; }
+.tgi-dup-group .keep { font-weight: 600; }
+.tgi-dup-kind { margin: 18px 0 4px; }
+.tgi-tab.is-active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.tgi-panel { display: none; }
+.tgi-panel.is-active { display: block; }
+
+/* karty */
+.tgi-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 20px 22px; margin-bottom: 16px; box-shadow: var(--shadow);
+}
+.tgi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-bottom: 14px; }
+.tgi-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 4px; }
+.tgi-field.tgi-wide { margin-top: 12px; }
+.tgi-field > label { font-weight: 600; color: var(--text); }
+.tgi-field small, .tgi-muted { color: var(--muted); font-size: 12px; }
+.tgi-app input[type="number"], .tgi-app select {
+    width: 100%; max-width: 260px; background: var(--soft); color: var(--text);
+    border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; min-height: 38px; box-shadow: none;
+}
+.tgi-app input:focus, .tgi-app select:focus { border-color: var(--accent2); outline: none; box-shadow: 0 0 0 3px rgba(157,180,232,.25); }
+.tgi-check, .tgi-radio { display: flex; align-items: center; gap: 10px; font-weight: 400 !important; cursor: pointer; }
+.tgi-radios { display: flex; flex-direction: column; gap: 8px; }
+.tgi-radio {
+    padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--soft);
+}
+.tgi-radio:has(input:checked) { border-color: var(--accent2); background: var(--card); box-shadow: 0 0 0 2px rgba(157,180,232,.25); }
+.tgi-radio.danger:has(input:checked) { border-color: var(--bad); box-shadow: 0 0 0 2px rgba(192,57,43,.2); }
+.tgi-app input[type="radio"], .tgi-app input[type="checkbox"] { margin: 0; }
+
+/* upozornenia + stav */
+.tgi-alert { border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; border: 1px solid var(--border); }
+.tgi-alert.warn { background: var(--warn-bg); border-color: var(--warn); color: var(--text); }
+.tgi-status { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.tgi-chip {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px 16px;
+    box-shadow: var(--shadow); min-width: 150px;
+}
+.tgi-chip b { display: block; font-size: 20px; color: var(--text); }
+.tgi-chip span { color: var(--muted); font-size: 12px; }
+.tgi-chip.warn { border-color: var(--warn); background: var(--warn-bg); }
+.tgi-chip.bad { border-color: var(--bad); background: var(--bad-bg); }
+.tgi-line { flex-basis: 100%; color: var(--text); padding: 2px 2px; }
+.tgi-line.warn { color: var(--warn); } .tgi-line.bad { color: var(--bad); font-weight: 600; }
+
+.tgi-path {
+    display: block; word-break: break-all; background: var(--soft); border: 1px solid var(--border);
+    color: var(--text); border-radius: 10px; padding: 10px 14px; font-size: 12px; margin-top: 8px;
+}
+
+/* tlačidlá */
+.tgi-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0; }
+.tgi-btn {
+    appearance: none; cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--text);
+    border-radius: 10px; padding: 10px 18px; font-size: 13px; font-weight: 600; transition: all .15s;
+}
+.tgi-btn:hover:not(:disabled) { border-color: var(--accent2); transform: translateY(-1px); }
+.tgi-btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.tgi-btn.danger { color: var(--bad); border-color: var(--bad); }
+.tgi-btn:disabled { opacity: .5; cursor: not-allowed; }
+.tgi-btn.small { padding: 6px 12px; font-size: 12px; }
+
+/* priebeh */
+.tgi-bar { background: var(--soft); border: 1px solid var(--border); border-radius: 999px; height: 14px; overflow: hidden; }
+.tgi-bar > div { background: linear-gradient(90deg, var(--accent2), var(--accent)); height: 100%; width: 0; transition: width .3s; }
+.tgi-statustext { margin: 10px 0 !important; font-weight: 600; }
+.tgi-log {
+    background: var(--log-bg); color: var(--log-text); border-radius: 10px; padding: 12px 14px;
+    height: 260px; overflow-y: auto; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.tgi-log.small { height: 150px; margin-top: 10px; }
+
+/* tabuľka záloh + dl */
+.tgi-table { width: 100%; border-collapse: collapse; }
+.tgi-table th { text-align: left; color: var(--muted); font-size: 12px; font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+.tgi-table td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.tgi-table td.tgi-right { text-align: right; white-space: nowrap; }
+.tgi-dl { display: grid; grid-template-columns: 140px 1fr; gap: 8px 16px; margin: 14px 0 0; }
+.tgi-dl dt { color: var(--muted); } .tgi-dl dd { margin: 0; font-weight: 600; }
+.tgi-app a { color: var(--accent2); }
+.tgi-app[data-theme="light"] a { color: var(--accent); }
+
+@media (max-width: 600px) {
+    .tgi-ver { position: static; display: inline-block; margin-top: 10px; }
+    .tgi-dl { grid-template-columns: 1fr; }
+}
+
+.tgi-live { opacity: .85; }
+.tgi-dots { display: inline-block; animation: tgi-blink 1s steps(2, start) infinite; }
+@keyframes tgi-blink { 50% { opacity: .2; } }
+
+/* tlačidlá-odkazy: text nesmie zdediť farbu odkazu */
+.tgi-app a.tgi-btn, .tgi-app[data-theme="light"] a.tgi-btn { text-decoration: none; display: inline-block; color: var(--text); }
+.tgi-app a.tgi-btn.primary, .tgi-app[data-theme="light"] a.tgi-btn.primary { color: var(--accent-text); }
+.tgi-app select option { background: var(--card); color: var(--text); }
+.tgi-app[data-theme="dark"] { color-scheme: dark; }
+.tgi-app[data-theme="dark"] .tgi-hero { background: #11111b; border-color: rgba(180,190,254,.3); }
+.tgi-app[data-theme="dark"] .tgi-ascii { color: #cba6f7; }
+.tgi-app[data-theme="dark"] .tgi-tagline { color: #89b4fa; }
+.tgi-app[data-theme="dark"] .tgi-ver { background: rgba(137,180,250,.14); color: #89b4fa; border-color: rgba(137,180,250,.3); }
+
+/* tmavá téma – Catppuccin Mocha */
+.tgi-app[data-theme="dark"] {
+    --bg: #1e1e2e; --card: #181825; --text: #cdd6f4; --muted: #a6adc8; --border: #313244;
+    --accent: #cba6f7; --accent-text: #11111b; --accent2: #b4befe; --soft: #313244;
+    --ok: #a6e3a1; --warn: #f9e2af; --warn-bg: #2a2638; --bad: #f38ba8; --bad-bg: #3a2231;
+    --log-bg: #11111b; --log-text: #a6e3a1; --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.3);
+}
+
+/* tretia téma – Rosé (svetlá, ružové akcenty) */
+.tgi-app[data-theme="rose"] {
+    --bg: #e6e9ef; --card: #eff1f5; --text: #4c4f69; --muted: #6c6f85; --border: #ccd0da;
+    --accent: #8839ef; --accent-text: #eff1f5; --accent2: #ea76cb; --soft: #e6e9ef;
+    --ok: #40a02b; --warn: #df8e1d; --warn-bg: #f7ecd6; --bad: #d20f39; --bad-bg: #f6dde2;
+    --log-bg: #1e1e2e; --log-text: #a6e3a1; --shadow: 0 1px 2px rgba(76,79,105,.08), 0 8px 24px rgba(136,57,239,.08);
+    color-scheme: light;
+}
+.tgi-app[data-theme="rose"] .tgi-hero { background: #eff1f5; border-color: rgba(234,118,203,.5); }
+.tgi-app[data-theme="rose"] .tgi-ascii { color: #8839ef; }
+.tgi-app[data-theme="rose"] .tgi-tagline { color: #1e66f5; }
+.tgi-app[data-theme="rose"] .tgi-ver { background: rgba(234,118,203,.14); color: #8839ef; border-color: rgba(234,118,203,.45); }
+.tgi-app[data-theme="rose"] a:not(.tgi-btn) { color: #1e66f5; }
+.tgi-app[data-theme="rose"] .tgi-tab.is-active { box-shadow: 0 0 0 2px rgba(234,118,203,.35); }
+
+/* Ko-fi karta (záložka O plugine) */
+.tgi-kofi { margin-top: 16px; }
+/* Ko-fi tlačidlo: vlastné tlačidlo v téme pluginu (žiadny obrázok ani iný súbor z cudzieho servera). Selektor je dosť konkrétny, aby ho neprebili pravidlá odkazov tém. */
+.tgi-app[data-theme] a.tgi-kofi-btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 36px; margin: 4px 0 10px; padding: 0 18px;
+    border-radius: 12px; background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; transition: filter .15s;
+}
+.tgi-app[data-theme] a.tgi-kofi-btn:hover, .tgi-app[data-theme] a.tgi-kofi-btn:focus { filter: brightness(1.1); color: var(--accent-text); }
+.tgi-app[data-theme] a.tgi-kofi-btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* ---------- vlastné potvrdzovacie okno (nahrádza confirm/prompt), vždy v téme pluginu ---------- */
+/* Okno je pripojené k <body>, preto je to samostatný .tgi-app (dedí farby témy cez data-theme). */
+.tgi-modal.tgi-app { position: fixed; inset: 0; z-index: 100000; display: flex; align-items: center; justify-content: center; padding: 20px; margin: 0; border-radius: 0; background: rgba(8,12,24,.55); animation: tgi-fade .15s ease-out; }
+.tgi-modal .tgi-modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 24px 64px rgba(0,0,0,.35); width: 100%; max-width: 480px; max-height: 90vh; overflow: auto; padding: 22px 24px; animation: tgi-pop .15s ease-out; }
+.tgi-modal .tgi-modal-box:focus { outline: none; }
+.tgi-modal .tgi-modal-title { margin: 0 0 8px; padding: 0; font-size: 17px; font-weight: 600; line-height: 1.3; color: var(--text); }
+.tgi-modal .tgi-modal-text { margin: 0 0 16px; color: var(--text); white-space: pre-line; }
+.tgi-modal .tgi-modal-input { display: block; width: 100%; box-sizing: border-box; margin: 0 0 16px; padding: 9px 12px; min-height: 0; background: var(--soft); color: var(--text); border: 1px solid var(--border); border-radius: 10px; box-shadow: none; font-size: 14px; line-height: 1.4; }
+.tgi-modal .tgi-modal-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; box-shadow: none; border-color: var(--accent); }
+.tgi-modal .tgi-modal-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.tgi-modal .tgi-modal-actions .tgi-btn:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+.tgi-modal .tgi-modal-actions .tgi-btn:disabled { opacity: .45; cursor: not-allowed; }
+body.tgi-modal-open { overflow: hidden; }
+@keyframes tgi-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tgi-pop { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tgi-modal.tgi-app, .tgi-modal .tgi-modal-box { animation: none; } }

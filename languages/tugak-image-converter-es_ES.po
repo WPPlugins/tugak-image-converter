@@ -1,0 +1,1443 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Tugak Image Converter\n"
+"Report-Msgid-Bugs-To: https://amarantine.dev\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: tugak-image-converter.php:1395 tugak-image-converter.php:1403
+#, php-format
+msgid " (%1$d %% of %2$s)"
+msgstr " (%1$d %% de %2$s)"
+
+#: tugak-image-converter.php:1375 tugak-image-converter.php:1391 tugak-image-converter.php:1403
+msgid " Disk space is freed when you delete the backups."
+msgstr " El espacio en disco se libera cuando borre las copias."
+
+#: tugak-image-converter.php:1377
+msgid " WARNING: some DB rows could not be changed safely, so no duplicate file was removed. Check the site."
+msgstr " ADVERTENCIA: algunas filas de la BD no se pudieron modificar de forma segura, por lo que no se eliminó ningún archivo duplicado. Revise el sitio."
+
+#: tugak-image-converter.php:1397 tugak-image-converter.php:1405
+msgid " WARNING: some DB rows could not be safely modified; originals were therefore not deleted. Check the site."
+msgstr " ATENCIÓN: algunas filas de la BD no se pudieron modificar con seguridad; por eso no se borraron los originales. Revise el sitio."
+
+#: tugak-image-converter.php:2837
+#, php-format
+msgid "%1$d WebP files stay on the disk, because some links to them could not be changed (%2$s). Correct the links there; after that the files can be deleted."
+msgstr "Archivos WebP que se quedan en el disco: %1$d, porque algunos enlaces a ellos no se pudieron cambiar (%2$s). Corrija allí los enlaces; después se pueden borrar los archivos."
+
+#: trait-tgi-dups.php:710
+#, php-format
+msgid "%1$d database rows could not be changed safely (%2$s). The duplicate files were therefore NOT removed; check the site."
+msgstr "No se pudieron modificar de forma segura %1$d filas de la base de datos (%2$s). Por ello NO se eliminaron los archivos duplicados; revise el sitio."
+
+#: tugak-image-converter.php:2581
+#, php-format
+msgid "%1$d links to old files remain in the database that could not be safely replaced (%2$s). Originals are therefore NOT moved or deleted – they stay in place."
+msgstr "Quedan %1$d enlaces a archivos antiguos en la base de datos que no se pudieron reemplazar con seguridad (%2$s). Por eso los originales NO se mueven ni se borran: se quedan en su sitio."
+
+#: tugak-image-converter.php:1529
+#, php-format
+msgid "%1$s: ERROR – %2$s"
+msgstr "%1$s: ERROR – %2$s"
+
+#: tugak-image-converter.php:1525
+#, php-format
+msgid "%1$s: skipped – %2$s"
+msgstr "%1$s: omitida – %2$s"
+
+#: i18n.php:144
+msgid "0 = do not resize."
+msgstr "0 = no reducir."
+
+#: i18n.php:146
+msgid "0 = unlimited (keeps the aspect ratio)."
+msgstr "0 = sin límite (mantiene la proporción)."
+
+#: i18n.php:108
+msgid "A TIF and a WebP with the same file name. Links to the TIF are rewritten to the WebP. Check and select them yourself."
+msgstr "Un TIF y un WebP con el mismo nombre de archivo. Los enlaces al TIF se reescriben al WebP. Revíselos y selecciónelos usted mismo."
+
+#: class-tgi-backup.php:341
+msgid "A backup is already running or unfinished (use “Resume” or “Cancel backup”)."
+msgstr "Ya hay una copia en curso o sin terminar (use “Continuar” o “Cancelar copia”)."
+
+#: class-tgi-zip.php:124
+msgid "A backup part is too large."
+msgstr "Una parte de la copia es demasiado grande."
+
+#: tugak-image-converter.php:1095 tugak-image-converter.php:1248
+msgid "A database/image backup is running. Start the conversion when it finishes."
+msgstr "Se está ejecutando una copia de la base de datos e imágenes. Inicie la conversión cuando termine."
+
+#: class-tgi-backup.php:470
+msgid "A job step is running right now. Wait a few seconds and try again."
+msgstr "Se está ejecutando un paso de la tarea. Espere unos segundos e inténtelo de nuevo."
+
+#: tugak-image-converter.php:1128
+msgid "A rollback is unfinished. Finish it first (Roll back button) before starting a new conversion."
+msgstr "Hay una reversión sin terminar. Termínela primero (botón Revertir) antes de iniciar una nueva conversión."
+
+#: i18n.php:93
+msgid "About"
+msgstr "Acerca de"
+
+#: i18n.php:282
+msgid "About the plugin"
+msgstr "Acerca del plugin"
+
+#: class-tgi-backup.php:333 class-tgi-backup.php:562
+msgid "An image conversion is running. Start the backup when it finishes (or pause it first)."
+msgstr "Se está ejecutando una conversión de imágenes. Inicie la copia cuando termine (o páusela primero)."
+
+#: i18n.php:141
+msgid "An unfinished job exists ({a}, phase: {b}, {c} s ago)."
+msgstr "Hay una tarea sin terminar ({a}, fase: {b}, hace {c} s)."
+
+#: i18n.php:180
+msgid "An unfinished job exists. You can resume it, or cancel it and start a new one."
+msgstr "Hay una tarea sin terminar. Puede continuarla, o cancelarla e iniciar una nueva."
+
+#: i18n.php:207
+msgid "Analysis finished (nothing was changed)."
+msgstr "Análisis terminado (no se cambió nada)."
+
+#: tugak-image-converter.php:998
+#, php-format
+msgid "Analysis: images found (JPG/PNG): %1$d, total %2$s."
+msgstr "Análisis: imágenes encontradas (JPG/PNG): %1$d, en total %2$s."
+
+#: i18n.php:162
+msgid "Analyze only"
+msgstr "Solo analizar"
+
+#: i18n.php:154
+msgid "Analyzing the media library…"
+msgstr "Analizando la biblioteca de medios…"
+
+#: class-tgi-backup.php:336
+msgid "Another backup is starting right now."
+msgstr "Otra copia se está iniciando ahora."
+
+#: tugak-image-converter.php:60
+msgid "Another copy of the plugin is already loaded (an old version?). Deactivate and delete it, then activate this one."
+msgstr "Ya hay otra copia del plugin cargada (¿una versión antigua?). Desactívela y bórrela, y luego active esta."
+
+#: tugak-image-converter.php:1103
+msgid "Another job is running or unfinished. You can resume it, or cancel it and start a new one."
+msgstr "Hay otra tarea en curso o sin terminar. Puede continuarla, o cancelarla e iniciar una nueva."
+
+#: tugak-image-converter.php:1098
+msgid "Another job is starting right now. Try again in a moment."
+msgstr "Otra tarea se está iniciando ahora. Inténtelo de nuevo en un momento."
+
+#: i18n.php:255
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: trait-tgi-dups.php:717
+msgid "Attachment IDs in content were updated."
+msgstr "Los ID de los archivos adjuntos en el contenido se actualizaron."
+
+#: i18n.php:283
+msgid "Author"
+msgstr "Autor"
+
+#: i18n.php:296
+msgid "Automatic (WordPress language)"
+msgstr "Automático (idioma de WordPress)"
+
+#: i18n.php:168
+msgid "Back"
+msgstr "Volver"
+
+#: class-tgi-backup.php:961
+#, php-format
+msgid "Backup completed: %s."
+msgstr "Copia completada: %s."
+
+#: i18n.php:176
+msgid "Backup folder name"
+msgstr "Nombre de la carpeta de copias"
+
+#: i18n.php:277
+msgid "Backup folder name (a-z, 0-9, hyphen; 3–24 characters). A random suffix is always appended. Empty = random default."
+msgstr "Nombre de la carpeta de copias (a-z, 0-9, guion; 3–24 caracteres). Siempre se añade un sufijo aleatorio. Vacío = predeterminado aleatorio."
+
+#: i18n.php:246
+msgid "Backup in progress…"
+msgstr "Copia en curso…"
+
+#: class-tgi-backup.php:486
+msgid "Backup not found."
+msgstr "No se encontró la copia."
+
+#: i18n.php:218
+msgid "Backup of original images and database"
+msgstr "Copia de seguridad de las imágenes originales y la base de datos"
+
+#: i18n.php:259
+msgid "Backup part size"
+msgstr "Tamaño de cada parte de la copia"
+
+#: i18n.php:91
+msgid "Backups"
+msgstr "Copias"
+
+#: tugak-image-converter.php:1414
+#, php-format
+msgid "Backups deleted (%d)."
+msgstr "Copias borradas (%d)."
+
+#: i18n.php:140
+msgid "Backups from an older plugin version were found ({n}). The current rollback cannot process them, so please leave them untouched."
+msgstr "Se encontraron copias de una versión anterior del plugin ({n}). La reversión actual no puede procesarlas, por lo que le recomiendo no modificarlas."
+
+#: tugak-image-converter.php:1387
+#, php-format
+msgid "Backups of merged duplicates deleted (%d)."
+msgstr "Copias de seguridad de los duplicados combinados eliminadas (%d)."
+
+#: i18n.php:97
+msgid "Before merging, make a full database backup (for example with your hosting or a backup plugin). Merging rewrites links in posts and pages. Undo restores the files and library entries of the removed copies, but links in posts stay on the kept image."
+msgstr "Antes de combinar, haga una copia de seguridad completa de la base de datos (por ejemplo, con su hosting o un plugin de copias de seguridad). La combinación reescribe los enlaces en entradas y páginas. Al deshacer se restauran los archivos y las entradas de la biblioteca de las copias eliminadas, pero los enlaces en las entradas permanecen en la imagen conservada."
+
+#: i18n.php:130
+msgid "Before your first run, back up the database and original images (Backups tab). The plugin won't delete anything until everything is verified, but a backup is always a good safety net."
+msgstr "Antes de ejecutarlo por primera vez, haga una copia de la base de datos y de las imágenes originales (pestaña Copias). El plugin no borrará nada hasta verificarlo todo, pero una copia siempre es un buen respaldo."
+
+#: i18n.php:287
+msgid "Bug report"
+msgstr "Informe de error"
+
+#: i18n.php:286
+msgid "Bug reports"
+msgstr "Informes de errores"
+
+#: i18n.php:150
+msgid "By default, the entire media library is processed, including images from themes and page builders."
+msgstr "Por defecto se procesa toda la biblioteca de medios, incluidas las imágenes de plantillas y constructores de páginas."
+
+#: i18n.php:153
+msgid "By default, these images are skipped and left as they are. Tick this if you want everything on your site to be WebP."
+msgstr "Por defecto, estas imágenes se omiten y se quedan como están. Marque esta opción si desea tener todo su sitio en WebP."
+
+#: i18n.php:251
+msgid "Cancel backup"
+msgstr "Cancelar copia"
+
+#: i18n.php:182
+msgid "Cancel it and start a new one"
+msgstr "Cancelarla e iniciar una nueva"
+
+#: i18n.php:166 i18n.php:178
+msgid "Cancel job"
+msgstr "Cancelar tarea"
+
+#: i18n.php:179
+msgid "Cancel the unfinished job? Images that were already converted stay and can be rolled back. You can then start the conversion again."
+msgstr "¿Cancelar la tarea sin terminar? Las imágenes ya convertidas se conservan y se pueden revertir. Después puede iniciar la conversión de nuevo."
+
+#: class-tgi-backup.php:146 class-tgi-zip.php:40
+msgid "Cannot write to the temporary backup file."
+msgstr "No se puede escribir en el archivo temporal de la copia."
+
+#: i18n.php:276
+msgid "Change"
+msgstr "Cambiar"
+
+#: i18n.php:195
+msgid "Checking generated files (CSS, JS)"
+msgstr "Comprobando archivos generados (CSS, JS)"
+
+#: tugak-image-converter.php:1982
+#, php-format
+msgid "Checking generated files (CSS, JS, JSON): %d."
+msgstr "Comprobando archivos generados (CSS, JS, JSON): %d."
+
+#: i18n.php:191
+msgid "Checking unfinished images"
+msgstr "Comprobando imágenes sin terminar"
+
+#: i18n.php:126
+msgid "Checking where image IDs are used"
+msgstr "Comprobando dónde se usan los ID de las imágenes"
+
+#: tugak-image-converter.php:1391
+#, php-format
+msgid "Cleanup finished. Moved to backup: %1$d, left in place: %2$d."
+msgstr "Limpieza terminada. Movidas a la copia: %1$d, dejadas en su sitio: %2$d."
+
+#: i18n.php:167
+msgid "Confirm"
+msgstr "Confirmar"
+
+#: i18n.php:185
+msgid "Confirm and delete backups"
+msgstr "Confirmar y borrar copias"
+
+#: i18n.php:212
+msgid "Connection to the server failed, retrying ({a}/{b})…"
+msgstr "Falló la conexión con el servidor, reintentando ({a}/{b})…"
+
+#: i18n.php:235
+msgid "Content"
+msgstr "Contenido"
+
+#: i18n.php:90
+msgid "Conversion"
+msgstr "Conversión"
+
+#: i18n.php:142
+msgid "Conversion settings"
+msgstr "Ajustes de conversión"
+
+#: i18n.php:152
+msgid "Convert even when the WebP is not smaller than the original"
+msgstr "Convertir aunque el WebP no sea más pequeño que el original"
+
+#: i18n.php:137
+msgid "Converted and cleaned up (rollback possible): {n}."
+msgstr "Convertidas y limpiadas (reversión posible): {n}."
+
+#: i18n.php:138
+msgid "Converted, originals kept in place (rollback possible): {n}."
+msgstr "Convertidas, originales conservados en su sitio (reversión posible): {n}."
+
+#: i18n.php:192
+msgid "Converting to WebP"
+msgstr "Convirtiendo a WebP"
+
+#: tugak-image-converter.php:1091 tugak-image-converter.php:2038
+msgid "Could not determine the uploads path from the URL."
+msgstr "No se pudo determinar la ruta de uploads desde la URL."
+
+#: class-tgi-backup.php:944 class-tgi-backup.php:951
+msgid "Could not finalize the backup file."
+msgstr "No se pudo finalizar el archivo de la copia."
+
+#: i18n.php:214
+msgid "Could not start the job (server error)."
+msgstr "No se pudo iniciar la tarea (error del servidor)."
+
+#: tugak-image-converter.php:955
+msgid "Counting the files on disk is partial (time limit), the real number is higher."
+msgstr "El recuento de archivos en el disco es parcial (límite de tiempo), la cifra real es mayor."
+
+#: i18n.php:224
+msgid "Create a ZIP of the original JPG/PNG images? Estimate: ~{a} images in the media library. The backup will contain more files, because every thumbnail size and any kept originals are backed up too. The database is not included, download it separately. This may take a while."
+msgstr "¿Crear un ZIP con las imágenes originales JPG/PNG? Estimación: ~{a} imágenes en la biblioteca de medios. La copia contendrá más archivos, porque también se guardan todos los tamaños de miniaturas y los originales conservados. La base de datos no está incluida, descárguela por separado. Puede tardar un rato."
+
+#: i18n.php:174 i18n.php:223
+msgid "Create backup"
+msgstr "Crear copia"
+
+#: i18n.php:225
+msgid "Created backups"
+msgstr "Copias creadas"
+
+#: tugak-image-converter.php:2444 tugak-image-converter.php:2489 trait-tgi-dups.php:642 trait-tgi-dups.php:675
+#, php-format
+msgid "DB read error: %s"
+msgstr "Error de lectura de BD: %s"
+
+#: tugak-image-converter.php:2540
+#, php-format
+msgid "DB write failed (%1$s): %2$s – row skipped."
+msgstr "Falló la escritura en la BD (%1$s): %2$s – fila omitida."
+
+#: i18n.php:203
+msgid "DELETE"
+msgstr "BORRAR"
+
+#: i18n.php:257
+msgid "Dark"
+msgstr "Oscuro"
+
+#: i18n.php:238
+msgid "Database backup"
+msgstr "Copia de seguridad de la base de datos"
+
+#: tugak-image-converter.php:2398
+msgid "Database link replacement verified (last pass: 0 changes)."
+msgstr "Reemplazo de enlaces en la base de datos verificado (última pasada: 0 cambios)."
+
+#: i18n.php:240
+msgid "Database only"
+msgstr "Solo la base de datos"
+
+#: i18n.php:233
+msgid "Date"
+msgstr "Fecha"
+
+#: i18n.php:175
+msgid "Delete backup"
+msgstr "Borrar copia"
+
+#: i18n.php:172
+msgid "Delete backups"
+msgstr "Borrar copias"
+
+#: i18n.php:101 i18n.php:121
+msgid "Delete backups of merged copies"
+msgstr "Eliminar copias de seguridad de las copias combinadas"
+
+#: i18n.php:231
+msgid "Delete from server"
+msgstr "Borrar del servidor"
+
+#: i18n.php:158
+msgid "Delete permanently – rollback will no longer be possible"
+msgstr "Borrar definitivamente – ya no será posible revertir"
+
+#: i18n.php:271
+msgid "Delete the data too when uninstalling"
+msgstr "Eliminar también los datos al desinstalar"
+
+#: i18n.php:232
+msgid "Delete this backup from the server? The file cannot be recovered."
+msgstr "¿Borrar esta copia del servidor? El archivo no se puede recuperar."
+
+#: i18n.php:199
+msgid "Deleting backups"
+msgstr "Borrando copias"
+
+#: i18n.php:129
+msgid "Deleting backups of merged copies"
+msgstr "Eliminando las copias de seguridad de las copias combinadas"
+
+#: i18n.php:200
+msgid "Done"
+msgstr "Listo"
+
+#: tugak-image-converter.php:1395
+#, php-format
+msgid "Done. Converted: %1$d, skipped: %2$d, failed: %3$d, potential saving: %4$s. DB rows changed: %5$d (skipped: %6$d). The originals were kept in place; disk space is freed only when you delete the backups. First check the site and clear caches (Divi, cache plugin, CDN)."
+msgstr "Listo. Convertidas: %1$d, omitidas: %2$d, fallidas: %3$d, ahorro potencial: %4$s. Filas de la BD modificadas: %5$d (omitidas: %6$d). Los originales se conservaron en su sitio; el espacio se libera solo cuando borre las copias. Primero revise el sitio y vacíe las cachés (Divi, plugin de caché, CDN)."
+
+#: tugak-image-converter.php:1403
+#, php-format
+msgid "Done. Converted: %1$d, skipped: %2$d, failed: %3$d, saved: %4$s. DB rows changed: %5$d (skipped: %6$d). Clear caches (Divi, cache plugin, CDN)."
+msgstr "Listo. Convertidas: %1$d, omitidas: %2$d, fallidas: %3$d, ahorrado: %4$s. Filas de la BD modificadas: %5$d (omitidas: %6$d). Vacíe las cachés (Divi, plugin de caché, CDN)."
+
+#: i18n.php:227
+msgid "Download"
+msgstr "Descargar"
+
+#: i18n.php:228
+msgid "Download all parts"
+msgstr "Descargar todas las partes"
+
+#: i18n.php:237
+msgid "Download database"
+msgstr "Descargar la base de datos"
+
+#: i18n.php:245
+msgid "Download database first"
+msgstr "Descargar primero la base de datos"
+
+#: i18n.php:94
+msgid "Duplicates"
+msgstr "Duplicados"
+
+#: i18n.php:289
+msgid "Environment (please keep):"
+msgstr "Entorno (por favor, no lo modifique):"
+
+#: class-tgi-backup.php:411
+#, php-format
+msgid "Error: %s (the backup is paused, you can resume or cancel it)"
+msgstr "Error: %s (la copia está en pausa, puede continuar o cancelarla)"
+
+#: tugak-image-converter.php:1323
+#, php-format
+msgid "Error: %s (the run is paused, you can resume)"
+msgstr "Error: %s (la ejecución está en pausa, puede continuar)"
+
+#: i18n.php:268
+msgid "Fast"
+msgstr "Rápida"
+
+#: i18n.php:221
+msgid "Files are stored in a protected folder on the server with a random name. Once you download the backup, I recommend deleting it from the server."
+msgstr "Los archivos están en una carpeta protegida del servidor con un nombre aleatorio. Le recomiendo borrar la copia del servidor después de descargarla."
+
+#: tugak-image-converter.php:937
+#, php-format
+msgid "Files in the media folder: %1$s (total %2$d files, %3$s)."
+msgstr "Archivos en la carpeta de medios: %1$s (total %2$d archivos, %3$s)."
+
+#: tugak-image-converter.php:940
+#, php-format
+msgid "Files in the media folder: none with an extension (total %1$d files, %2$s)."
+msgstr "Archivos en la carpeta de medios: ninguno con extensión (total %1$d archivos, %2$s)."
+
+#: tugak-image-converter.php:1004
+#, php-format
+msgid "Files missing on disk (will be skipped): %d."
+msgstr "Archivos que faltan en el disco (se omitirán): %d."
+
+#: tugak-image-converter.php:2696
+#, php-format
+msgid "Files restored. Reverse link replacement in the database (%d files)…"
+msgstr "Archivos restaurados. Reemplazo inverso de enlaces en la base de datos (%d archivos)…"
+
+#: tugak-image-converter.php:948
+#, php-format
+msgid "Files without an extension: %d."
+msgstr "Archivos sin extensión: %d."
+
+#: i18n.php:249
+msgid "Finalizing the ZIP"
+msgstr "Finalizando el ZIP"
+
+#: i18n.php:95
+msgid "Find and merge duplicate images"
+msgstr "Buscar y combinar imágenes duplicadas"
+
+#: i18n.php:247
+msgid "Finding files"
+msgstr "Buscando archivos"
+
+#: i18n.php:173
+msgid "Finish cleanup"
+msgstr "Terminar la limpieza"
+
+#: i18n.php:186
+msgid "Finish cleanup (move originals to backup)"
+msgstr "Terminar la limpieza (mover los originales a la copia)"
+
+#: tugak-image-converter.php:1158
+msgid "Finish or roll back the unfinished conversion first, then merge duplicates."
+msgstr "Primero termine o revierta la conversión sin terminar y después combine los duplicados."
+
+#: tugak-image-converter.php:1175
+msgid "Finish the unfinished conversion first (or roll it back), then delete the backups."
+msgstr "Termine primero la conversión sin terminar (o reviértala) y luego borre las copias."
+
+#: i18n.php:252
+msgid "Folder"
+msgstr "Carpeta"
+
+#: tugak-image-converter.php:1068
+#, php-format
+msgid "For %1$d of %2$d sample images the WebP would not be smaller than the original (they would be skipped unless you choose to convert anyway)."
+msgstr "En %1$d de %2$d imágenes de la muestra el WebP no sería más pequeño que el original (se omitirían salvo que elija convertir de todos modos)."
+
+#: class-tgi-backup.php:781
+#, php-format
+msgid "Found %1$d images (%2$s)."
+msgstr "Se encontraron %1$d imágenes (%2$s)."
+
+#: i18n.php:102
+msgid "Found duplicates"
+msgstr "Duplicados encontrados"
+
+#: i18n.php:133
+msgid "Free space"
+msgstr "Espacio libre"
+
+#: i18n.php:113
+msgid "Frees {s} when you delete the backups"
+msgstr "Libera {s} cuando borre las copias"
+
+#: tugak-image-converter.php:2019
+#, php-format
+msgid "Generated files checked (%d), no links to old images."
+msgstr "Archivos generados comprobados (%d), sin enlaces a imágenes antiguas."
+
+#: tugak-image-converter.php:2016
+#, php-format
+msgid "Generated files still contain links to old images (%s). The originals are therefore NOT moved or deleted – they stay in place. Clear caches or let the files regenerate (Divi, Elementor), then run “Finish cleanup” again."
+msgstr "Los archivos generados aún contienen enlaces a imágenes antiguas (%s). Por eso los originales NO se mueven ni se borran: se quedan en su sitio. Vacíe las cachés o deje que los archivos se regeneren (Divi, Elementor) y vuelva a ejecutar «Terminar la limpieza»."
+
+#: tugak-image-converter.php:2710
+#, php-format
+msgid "ID %1$d: not restored, because another image now uses the file name %2$s. Both images are kept and the original stays in the backup. Delete the other image and roll back again."
+msgstr "ID %1$d: no se ha restaurado porque otra imagen usa ahora el nombre de archivo %2$s. Se conservan las dos imágenes y el original sigue en la copia. Elimine la otra imagen y revierta de nuevo."
+
+#: trait-tgi-dups.php:897
+#, php-format
+msgid "ID %1$d: something on the site still uses this copy by its ID (%2$s), so it stays in the media library."
+msgstr "ID %1$d: algo en el sitio todavía usa esta copia por su ID (%2$s), por eso se queda en la biblioteca de medios."
+
+#: trait-tgi-dups.php:938 trait-tgi-dups.php:969
+#, php-format
+msgid "ID %d cannot be restored (the backup files are missing or the names are taken)."
+msgstr "No se puede restaurar el ID %d (faltan los archivos de la copia de seguridad o los nombres ya están en uso)."
+
+#: tugak-image-converter.php:2600
+#, php-format
+msgid "ID %d: another media library entry uses the same file, so the original files stay in place."
+msgstr "ID %d: otra entrada de la biblioteca de medios usa el mismo archivo, por eso los archivos originales se quedan en su lugar."
+
+#: tugak-image-converter.php:2717
+#, php-format
+msgid "ID %d: cannot be restored (original files are missing), left as is."
+msgstr "ID %d: no se puede restaurar (faltan los archivos originales), se deja como está."
+
+#: tugak-image-converter.php:2604
+#, php-format
+msgid "ID %d: old files could not be moved (left in place, the site works)."
+msgstr "ID %d: no se pudieron mover los archivos antiguos (se dejaron en su sitio, el sitio funciona)."
+
+#: tugak-image-converter.php:1467
+#, php-format
+msgid "ID %d: restored after an interruption, will be processed again."
+msgstr "ID %d: restaurada tras una interrupción, se procesará de nuevo."
+
+#: trait-tgi-dups.php:360
+#, php-format
+msgid "ID %d: the file changed since the scan, the image is skipped."
+msgstr "ID %d: el archivo cambió desde el análisis, se omite la imagen."
+
+#: trait-tgi-dups.php:355
+#, php-format
+msgid "ID %d: the file is missing, the image is skipped."
+msgstr "ID %d: falta el archivo, se omite la imagen."
+
+#: trait-tgi-dups.php:903
+#, php-format
+msgid "ID %d: the files could not be moved to the backup, the image is left in place."
+msgstr "ID %d: no se pudieron mover los archivos a la copia de seguridad, la imagen se deja en su lugar."
+
+#: tugak-image-converter.php:1281
+#, php-format
+msgid "ID %d: the server crashed during conversion twice (memory/time/library). The image is skipped and stays original."
+msgstr "ID %d: el servidor falló dos veces durante la conversión (memoria/tiempo/biblioteca). La imagen se omite y queda original."
+
+#: tugak-image-converter.php:1284
+#, php-format
+msgid "ID %d: the server crashed during conversion, trying once more."
+msgstr "ID %d: el servidor falló durante la conversión, lo intento una vez más."
+
+#: i18n.php:105
+msgid "Identical files"
+msgstr "Archivos idénticos"
+
+#: i18n.php:151
+msgid "If WebP is not smaller"
+msgstr "Si el WebP no es más pequeño"
+
+#: trait-tgi-dups.php:339 trait-tgi-dups.php:755
+#, php-format
+msgid "Image ID %d (the one to keep) has no file on disk. Nothing was changed."
+msgstr "La imagen con ID %d (la que se conserva) no tiene archivo en el disco. No se cambió nada."
+
+#: class-tgi-backup.php:865
+#, php-format
+msgid "Images packed (%d)."
+msgstr "Imágenes empaquetadas (%d)."
+
+#: i18n.php:136
+msgid "In progress: {n} (finish or restore from backup)."
+msgstr "En curso: {n} (terminar o restaurar desde la copia)."
+
+#: i18n.php:241
+msgid "Includes a database dump (made by an older version): download it, then delete it from the server."
+msgstr "Incluye un volcado de la base de datos (creado por una versión anterior): descárguelo y después bórrelo del servidor."
+
+#: tugak-image-converter.php:539 class-tgi-backup.php:98 class-tgi-backup.php:101
+msgid "Insufficient permissions."
+msgstr "Permisos insuficientes."
+
+#: tugak-image-converter.php:2566
+msgid "Internal safeguard: cleanup without verified URL replacement."
+msgstr "Salvaguarda interna: limpieza sin reemplazo de URL verificado."
+
+#: tugak-image-converter.php:2828
+msgid "Internal safeguard: deleting new files without verified reverse URL replacement."
+msgstr "Salvaguarda interna: borrado de archivos nuevos sin reemplazo inverso de URL verificado."
+
+#: tugak-image-converter.php:1082
+msgid "Invalid job type."
+msgstr "Tipo de tarea no válido."
+
+#: class-tgi-backup.php:438
+msgid "Invalid name (3–24 characters: a-z, 0-9, hyphen)."
+msgstr "Nombre no válido (3–24 caracteres: a-z, 0-9, guion)."
+
+#: i18n.php:279
+msgid "Invalid name."
+msgstr "Nombre no válido."
+
+#: i18n.php:208
+msgid "Job started ({a}), items: {b}."
+msgstr "Tarea iniciada ({a}), elementos: {b}."
+
+#: i18n.php:157
+msgid "Keep on disk until you confirm the cleanup – recommended; rollback is possible, space is freed only when you delete the backups"
+msgstr "Dejar en el disco hasta que confirme la limpieza – recomendado; la reversión es posible, el espacio se libera solo cuando borre las copias"
+
+#: i18n.php:254
+msgid "Language"
+msgstr "Idioma"
+
+#: i18n.php:242
+msgid "Last database backup: {t}."
+msgstr "Última copia de la base de datos: {t}."
+
+#: i18n.php:114
+msgid "Last scan: {t} ({n} images checked)."
+msgstr "Último análisis: {t} ({n} imágenes revisadas)."
+
+#: i18n.php:256
+msgid "Light"
+msgstr "Claro"
+
+#: tugak-image-converter.php:1884
+#, php-format
+msgid "Link map: %d files. Starting the safe database replacement…"
+msgstr "Mapa de enlaces: %d archivos. Iniciando el reemplazo seguro en la base de datos…"
+
+#: tugak-image-converter.php:2402
+msgid "Link replacement did not stabilize after 4 passes (is someone editing content during the run?). Files were NOT deleted. Try again when nobody is editing."
+msgstr "El reemplazo de enlaces no se estabilizó tras 4 pasadas (¿alguien edita contenido durante la ejecución?). Los archivos NO se borraron. Inténtelo de nuevo cuando nadie edite."
+
+#: i18n.php:131
+msgid "Loading status…"
+msgstr "Cargando estado…"
+
+#: i18n.php:145
+msgid "Maximum height (px)"
+msgstr "Alto máximo (px)"
+
+#: i18n.php:143
+msgid "Maximum width (px)"
+msgstr "Ancho máximo (px)"
+
+#: i18n.php:244
+msgid "Merge anyway"
+msgstr "Combinar de todos modos"
+
+#: i18n.php:117
+msgid "Merge duplicates"
+msgstr "Combinar duplicados"
+
+#: tugak-image-converter.php:1375
+#, php-format
+msgid "Merge finished. Duplicates removed and backed up: %1$d, left in place: %2$d. DB rows changed: %3$d. Clear caches (Divi, cache plugin, CDN)."
+msgstr "Combinación finalizada. Duplicados eliminados y respaldados: %1$d, dejados en su lugar: %2$d. Filas de la BD modificadas: %3$d. Vacíe las cachés (Divi, plugin de caché, CDN)."
+
+#: trait-tgi-dups.php:404
+#, php-format
+msgid "Merge plan: %1$d duplicates into %2$d images to keep, %3$d link mappings."
+msgstr "Plan de combinación: %1$d duplicados en %2$d imágenes que se conservan, %3$d asignaciones de enlaces."
+
+#: i18n.php:99
+msgid "Merge selected"
+msgstr "Combinar seleccionados"
+
+#: i18n.php:118
+msgid "Merge the selected groups? One image of each group stays, links and featured images are pointed to it, and the other copies are moved to the backup folder. Make sure you have a database backup."
+msgstr "¿Combinar los grupos seleccionados? De cada grupo se conserva una imagen, los enlaces y las imágenes destacadas se redirigen a ella y las demás copias se mueven a la carpeta de copias de seguridad. Asegúrese de tener una copia de seguridad de la base de datos."
+
+#: i18n.php:115
+msgid "Merged copies in backup: {n}."
+msgstr "Copias combinadas en la copia de seguridad: {n}."
+
+#: i18n.php:156
+msgid "Move to backup right away – rollback is possible"
+msgstr "Mover a la copia de inmediato – la reversión es posible"
+
+#: i18n.php:127
+msgid "Moving duplicates to the backup"
+msgstr "Moviendo los duplicados a la copia de seguridad"
+
+#: i18n.php:226
+msgid "No backups yet."
+msgstr "Aún no hay copias."
+
+#: class-tgi-backup.php:566
+msgid "No database tables found."
+msgstr "No se encontraron tablas de la base de datos."
+
+#: i18n.php:104
+msgid "No duplicates found."
+msgstr "No se encontraron duplicados."
+
+#: trait-tgi-dups.php:305
+msgid "No group of duplicates is selected."
+msgstr "No se ha seleccionado ningún grupo de duplicados."
+
+#: i18n.php:103
+msgid "No scan yet. Click “Scan for duplicates”."
+msgstr "Aún no se ha realizado ningún análisis. Haga clic en «Buscar duplicados»."
+
+#: class-tgi-backup.php:777
+#, php-format
+msgid "Not enough free disk space for the backup (%s needed)."
+msgstr "No hay suficiente espacio libre en el disco para la copia (se necesitan %s)."
+
+#: tugak-image-converter.php:1134 class-tgi-backup.php:354
+msgid "Not enough free disk space."
+msgstr "No hay suficiente espacio libre en el disco."
+
+#: tugak-image-converter.php:1091
+msgid "Nothing was changed."
+msgstr "No se modificó nada."
+
+#: tugak-image-converter.php:952
+#, php-format
+msgid "Of these, thumbnail sizes (name ends in -WxH): %d."
+msgstr "De ellos, tamaños de miniatura (el nombre termina en -AxA): %d."
+
+#: i18n.php:272
+msgid "Off by default: the data stays on the server and a new installation finds it. When on, these are deleted for good: settings, backups of the original pictures, ZIP backups, the records for undoing changes and the redirects of old picture addresses."
+msgstr "Desactivado por defecto: los datos quedan en el servidor y una nueva instalación los encuentra. Si lo activa, se eliminan definitivamente: los ajustes, las copias de las imágenes originales, las copias ZIP, los registros para deshacer los cambios y las redirecciones de las direcciones antiguas de las imágenes."
+
+#: i18n.php:149
+msgid "Only images attached to posts and pages"
+msgstr "Solo imágenes adjuntas a entradas y páginas"
+
+#: i18n.php:155
+msgid "Original files"
+msgstr "Archivos originales"
+
+#: i18n.php:160
+msgid "Original images are moved here when “Move to backup right away” is selected, or after “Finish cleanup”. The folder is protected (.htaccess and index.php)."
+msgstr "Las imágenes originales se mueven aquí si elige “Mover a la copia de inmediato” o tras “Terminar la limpieza”. La carpeta está protegida (.htaccess e index.php)."
+
+#: tugak-image-converter.php:944
+#, php-format
+msgid "Other file types (not shown): %d."
+msgstr "Otros tipos de archivo (no mostrados): %d."
+
+#: i18n.php:248
+msgid "Packing images into the ZIP"
+msgstr "Empaquetando imágenes en el ZIP"
+
+#: tugak-image-converter.php:2405
+#, php-format
+msgid "Pass %1$d: %2$d changes, %3$d conflicts. Verification pass…"
+msgstr "Pasada %1$d: %2$d cambios, %3$d conflictos. Pasada de verificación…"
+
+#: i18n.php:165
+msgid "Pause"
+msgstr "Pausar"
+
+#: i18n.php:211
+msgid "Paused. Nothing was lost, you can resume."
+msgstr "En pausa. No se perdió nada, puede continuar."
+
+#: i18n.php:170
+msgid "Permanent deletion of originals"
+msgstr "Borrado permanente de los originales"
+
+#: i18n.php:122
+msgid "Permanently delete the backed-up copies of the merged duplicates? Undoing the merges will no longer be possible."
+msgstr "¿Eliminar de forma permanente las copias de seguridad de los duplicados combinados? Ya no será posible deshacer las combinaciones."
+
+#: i18n.php:205
+msgid "Permanently delete the backups of the original images? Rollback will no longer be possible."
+msgstr "¿Borrar definitivamente las copias de las imágenes originales? Después ya no será posible la reversión."
+
+#: i18n.php:124
+msgid "Planning the merge"
+msgstr "Planificando la combinación"
+
+#: i18n.php:288
+msgid "Please describe what happened and what you expected:"
+msgstr "Describa lo que ocurrió y lo que esperaba:"
+
+#: i18n.php:270
+msgid "Plugin data"
+msgstr "Datos del plugin"
+
+#: i18n.php:253
+msgid "Plugin settings"
+msgstr "Ajustes del plugin"
+
+#: i18n.php:273
+msgid "Posts, pages, media, tags, categories and users always stay."
+msgstr "Las entradas, páginas, medios, etiquetas, categorías y usuarios se conservan siempre."
+
+#: i18n.php:193
+msgid "Preparing the link map"
+msgstr "Preparando el mapa de enlaces"
+
+#: i18n.php:187
+msgid "Preparing…"
+msgstr "Preparando…"
+
+#: i18n.php:217
+msgid "Processing is currently running. Progress is saved on the server and can be resumed, though it's better to wait a moment."
+msgstr "El proceso está en marcha. Está guardado en el servidor y se puede reanudar, pero es mejor esperar un momento."
+
+#: i18n.php:189
+msgid "Progress"
+msgstr "Progreso"
+
+#: i18n.php:198
+msgid "Removing WebP files after rollback"
+msgstr "Eliminando WebP tras la reversión"
+
+#: i18n.php:194
+msgid "Replacing links in the database"
+msgstr "Reemplazando enlaces en la base de datos"
+
+#: i18n.php:204
+msgid "Restore all converted images to their original state (files and database links)?"
+msgstr "¿Devolver todas las imágenes convertidas a su estado original (archivos y enlaces en la base de datos)?"
+
+#: i18n.php:120
+msgid "Restore the files and library entries of all merged copies from the backup? Links in posts stay on the kept images."
+msgstr "¿Restaurar desde la copia de seguridad los archivos y las entradas de la biblioteca de todas las copias combinadas? Los enlaces en las entradas permanecen en las imágenes conservadas."
+
+#: i18n.php:128
+msgid "Restoring merged copies"
+msgstr "Restaurando las copias combinadas"
+
+#: i18n.php:197
+msgid "Restoring original files"
+msgstr "Restaurando los archivos originales"
+
+#: i18n.php:164
+msgid "Resume interrupted run"
+msgstr "Continuar la ejecución interrumpida"
+
+#: i18n.php:181
+msgid "Resume it"
+msgstr "Continuarla"
+
+#: i18n.php:209
+msgid "Resuming the unfinished job…"
+msgstr "Continuando la tarea sin terminar…"
+
+#: i18n.php:171
+msgid "Roll back"
+msgstr "Revertir"
+
+#: i18n.php:184
+msgid "Roll everything back"
+msgstr "Revertir todo"
+
+#: tugak-image-converter.php:1411
+#, php-format
+msgid "Rollback finished. Restored: %1$d, cannot be restored: %2$d. Clear caches."
+msgstr "Reversión terminada. Restauradas: %1$d, no se pueden restaurar: %2$d. Vacíe las cachés."
+
+#: i18n.php:258
+msgid "Rosé"
+msgstr "Rosé"
+
+#: trait-tgi-dups.php:309
+msgid "Run the scan first."
+msgstr "Primero ejecute el análisis."
+
+#: tugak-image-converter.php:1269
+msgid "Running out of disk space, the run is paused (nothing was lost)."
+msgstr "Queda poco espacio en el disco, la ejecución está en pausa (no se perdió nada)."
+
+#: i18n.php:89
+msgid "Safe JPG/PNG to WebP conversion, database link replacement, backup and rollback."
+msgstr "Conversión segura de JPG/PNG a WebP, reemplazo de enlaces en la base de datos, copia de seguridad y reversión."
+
+#: tugak-image-converter.php:145
+msgid "Safe bulk JPG/PNG to WebP converter with database link replacement, backup of originals and rollback."
+msgstr "Conversión masiva y segura de JPG/PNG a WebP con sustitución de enlaces en la base de datos, copia de seguridad de los originales y reversión."
+
+#: i18n.php:110
+msgid "Same name and same size in pixels, but the files differ. Check them before merging."
+msgstr "Mismo nombre y mismo tamaño en píxeles, pero los archivos son distintos. Revíselos antes de combinar."
+
+#: tugak-image-converter.php:1065
+#, php-format
+msgid "Sample of %1$d images: average saving of about %2$d %%, estimated total saving about %3$s (the actual result may differ)."
+msgstr "Muestra de %1$d imágenes: ahorro medio de aproximadamente %2$d %%, ahorro total estimado de aproximadamente %3$s (el resultado real puede variar)."
+
+#: i18n.php:264
+msgid "Save LOG"
+msgstr "Guardar LOG"
+
+#: i18n.php:262
+msgid "Save settings"
+msgstr "Guardar ajustes"
+
+#: i18n.php:263
+msgid "Saved."
+msgstr "Guardado."
+
+#: tugak-image-converter.php:1371
+#, php-format
+msgid "Scan finished. Groups of duplicates found: %d. Nothing was changed."
+msgstr "Análisis finalizado. Grupos de duplicados encontrados: %d. No se cambió nada."
+
+#: trait-tgi-dups.php:85
+#, php-format
+msgid "Scan finished: %1$d images checked, %2$d groups of duplicates found."
+msgstr "Análisis finalizado: %1$d imágenes revisadas, %2$d grupos de duplicados encontrados."
+
+#: i18n.php:98
+msgid "Scan for duplicates"
+msgstr "Buscar duplicados"
+
+#: i18n.php:123
+msgid "Scanning images"
+msgstr "Analizando imágenes"
+
+#: i18n.php:148
+msgid "Scope"
+msgstr "Alcance"
+
+#: i18n.php:116
+msgid "Select at least one group."
+msgstr "Seleccione al menos un grupo."
+
+#: i18n.php:92
+msgid "Settings"
+msgstr "Ajustes"
+
+#: tugak-image-converter.php:554 i18n.php:281
+msgid "Settings could not be saved."
+msgstr "No se pudieron guardar los ajustes."
+
+#: i18n.php:234
+msgid "Size"
+msgstr "Tamaño"
+
+#: class-tgi-backup.php:868
+#, php-format
+msgid "Skipped files: %d (disappeared or unreadable)."
+msgstr "Archivos omitidos: %d (desaparecieron o no se pudieron leer)."
+
+#: i18n.php:266
+msgid "Slow"
+msgstr "Lenta"
+
+#: i18n.php:269
+msgid "Slow: shorter steps and longer pauses, easier on the server and the site. Fast: longer steps and short pauses, finishes sooner but loads the server more."
+msgstr "Lenta: pasos más cortos y pausas más largas, cuida el servidor y el sitio. Rápida: pasos más largos y pausas cortas, termina antes pero carga más el servidor."
+
+#: tugak-image-converter.php:2573
+msgid "Some DB rows could not be safely modified, so originals are NOT deleted but moved to the backup."
+msgstr "Algunas filas de la BD no se pudieron modificar con seguridad, por eso los originales NO se borran sino que se mueven a la copia."
+
+#: i18n.php:267
+msgid "Standard"
+msgstr "Estándar"
+
+#: i18n.php:169
+msgid "Start conversion"
+msgstr "Iniciar la conversión"
+
+#: i18n.php:163
+msgid "Start optimization"
+msgstr "Iniciar optimización"
+
+#: i18n.php:201
+msgid "Start the conversion? Original files will not be deleted until everything is verified. Have you already created a backup of your site?"
+msgstr "¿Iniciar la conversión? Los archivos originales no se borrarán hasta que todo esté verificado. ¿Ya ha creado una copia de seguridad de su sitio?"
+
+#: i18n.php:188
+msgid "Starting…"
+msgstr "Iniciando…"
+
+#: i18n.php:210
+msgid "Stopping after the current step finishes…"
+msgstr "Deteniendo al terminar el paso actual…"
+
+#: i18n.php:290
+msgid "Support development"
+msgstr "Apoye el desarrollo"
+
+#: i18n.php:293
+msgid "Support me on Ko-fi"
+msgstr "Apóyeme en Ko-fi"
+
+#: i18n.php:292
+msgid "Support the development"
+msgstr "Apoyar el desarrollo"
+
+#: i18n.php:109
+msgid "Suspected duplicates"
+msgstr "Posibles duplicados"
+
+#: i18n.php:261
+msgid "System default"
+msgstr "Según el sistema"
+
+#: i18n.php:107
+msgid "TIF + WebP with the same name"
+msgstr "TIF + WebP con el mismo nombre"
+
+#: class-tgi-backup.php:326
+msgid "The PHP ZipArchive (zip) extension is missing on the server."
+msgstr "Falta la extensión PHP ZipArchive (zip) en el servidor."
+
+#: class-tgi-backup.php:571
+msgid "The PHP extension zlib is missing on the server, so the database cannot be downloaded safely. Use the backup from your hosting."
+msgstr "Falta la extensión zlib de PHP en el servidor, por lo que la base de datos no se puede descargar de forma segura. Use la copia de seguridad del alojamiento."
+
+#: i18n.php:219
+msgid "The ZIP holds all original JPG/PNG images (including thumbnails). The database is never stored on the server: download it to your computer with “Download database”. Neither action changes or deletes any data."
+msgstr "El ZIP contiene todas las imágenes originales JPG/PNG (incluidas las miniaturas). La base de datos nunca se guarda en el servidor: descárguela a su equipo con «Descargar la base de datos». Ninguna de las dos acciones modifica ni borra datos."
+
+#: tugak-image-converter.php:1000
+msgid "The analysis is partial (time limit); the real number is higher."
+msgstr "El análisis es parcial (límite de tiempo); el número real es mayor."
+
+#: class-tgi-zip.php:187
+msgid "The backup file list is damaged."
+msgstr "La lista de archivos de la copia está dañada."
+
+#: class-tgi-backup.php:349
+msgid "The backup folder is not writable."
+msgstr "No se puede escribir en la carpeta de copias."
+
+#: i18n.php:250
+msgid "The backup is ready. You can download it."
+msgstr "La copia está lista. Puede descargarla."
+
+#: i18n.php:260
+msgid "The backup is split into separate ZIP files of this size. Smaller parts are easier to download if the server or firewall blocks large files."
+msgstr "La copia se divide en archivos ZIP independientes de este tamaño. Las partes más pequeñas se descargan mejor si el servidor o el cortafuegos bloquea archivos grandes."
+
+#: class-tgi-backup.php:478
+msgid "The backup was cancelled, temporary files deleted."
+msgstr "La copia se canceló, archivos temporales borrados."
+
+#: class-tgi-backup.php:497
+msgid "The backup was deleted from the server."
+msgstr "La copia se borró del servidor."
+
+#: tugak-image-converter.php:1149
+msgid "The cleanup cannot be finished while a conversion or rollback is unfinished. Finish it or roll it back."
+msgstr "No se puede terminar la limpieza mientras haya una conversión o reversión sin terminar. Termínela o revierta."
+
+#: i18n.php:222
+msgid "The database file contains sensitive data (e.g. password hashes). Keep it in a safe place and do not upload it to a public folder."
+msgstr "El archivo de la base de datos contiene datos sensibles (por ejemplo, hashes de contraseñas). Guárdelo en un lugar seguro y no lo suba a una carpeta pública."
+
+#: i18n.php:239
+msgid "The database is sent straight to your browser as a compressed SQL file (.sql.gz); nothing is stored on the server. Keep this page open until the download finishes. If your hosting cuts off a very large download or a table stops being readable on the way, the file will not unpack: use your hosting backup in that case."
+msgstr "La base de datos se envía directamente a su navegador como un archivo SQL comprimido (.sql.gz); no se guarda nada en el servidor. Mantenga esta página abierta hasta que termine la descarga. Si su alojamiento interrumpe una descarga muy grande o una tabla deja de poder leerse durante la descarga, el archivo no se podrá descomprimir: en ese caso use la copia de seguridad del alojamiento."
+
+#: class-tgi-backup.php:581
+#, php-format
+msgid "The database was not downloaded: the table %s cannot be read. Repair it or use the backup from your hosting."
+msgstr "La base de datos no se descargó: no se puede leer la tabla %s. Repárela o use la copia de seguridad del alojamiento."
+
+#: class-tgi-backup.php:803
+msgid "The file list cannot be opened."
+msgstr "No se puede abrir la lista de archivos."
+
+#: i18n.php:106
+msgid "The files are exactly the same. Selected by default."
+msgstr "Los archivos son exactamente iguales. Seleccionados de forma predeterminada."
+
+#: class-tgi-backup.php:454
+msgid "The folder could not be renamed."
+msgstr "No se pudo renombrar la carpeta."
+
+#: i18n.php:161
+msgid "The folder will be created on the first move in:"
+msgstr "La carpeta se creará en el primer movimiento en:"
+
+#: tugak-image-converter.php:1244 tugak-image-converter.php:1317 class-tgi-backup.php:381
+msgid "The job does not exist or was cancelled."
+msgstr "La tarea no existe o fue cancelada."
+
+#: i18n.php:183
+msgid "The job was cancelled."
+msgstr "La tarea se canceló."
+
+#: tugak-image-converter.php:1229
+msgid "The job was cancelled. Images that were already converted stay and can be rolled back."
+msgstr "La tarea se canceló. Las imágenes ya convertidas se conservan y se pueden revertir."
+
+#: i18n.php:280
+msgid "The language will change after a page reload (a task is running now)."
+msgstr "El idioma cambiará al recargar la página (hay una tarea en curso)."
+
+#: i18n.php:294
+msgid "The link opens Ko-fi in a new tab. The plugin itself loads nothing from Ko-fi and sends nothing."
+msgstr "El enlace abre Ko-fi en una pestaña nueva. El plugin en sí no carga nada de Ko-fi ni envía nada."
+
+#: i18n.php:278 class-tgi-backup.php:443
+msgid "The name can only be changed when no backup exists and nothing is running."
+msgstr "El nombre solo se puede cambiar cuando no existe ninguna copia y nada está en ejecución."
+
+#: i18n.php:139
+msgid "The originals were kept in place so the site does not break. Check the site (after clearing caches), then press “Finish cleanup”. Disk space is freed only when you delete the backups."
+msgstr "Los originales se conservaron en su sitio para que el sitio no se rompa. Revise el sitio (tras vaciar las cachés) y luego pulse «Terminar la limpieza». El espacio en disco se libera solo cuando borre las copias."
+
+#: i18n.php:206
+msgid "The originals will be moved to the backup. Rollback stays possible; disk space is freed only when you delete the backups. Before that, check the site and clear caches (Divi, cache plugin, CDN). Continue?"
+msgstr "Los originales se moverán a la copia. La reversión seguirá siendo posible; el espacio en disco se libera solo cuando borre las copias. Antes, revise el sitio y vacíe las cachés (Divi, plugin de caché, CDN). ¿Continuar?"
+
+#: i18n.php:243
+msgid "The plugin has not made any database backup yet."
+msgstr "El plugin todavía no ha hecho ninguna copia de la base de datos."
+
+#: i18n.php:230
+#, php-format
+msgid "The plugin is also installed as another copy (folder: %s). Deactivate and delete the older copy so that two versions do not run at once."
+msgstr "El plugin también está instalado como otra copia (carpeta: %s). Desactive y elimine la copia anterior para que no se ejecuten dos versiones a la vez."
+
+#: tugak-image-converter.php:2376
+msgid "The reverse link map is empty although restored images exist. New files are NOT deleted. Use a database backup."
+msgstr "El mapa de enlaces inverso está vacío aunque existen imágenes restauradas. Los archivos nuevos NO se borran. Use una copia de la base de datos."
+
+#: tugak-image-converter.php:1071
+msgid "The saving could not be estimated (the sample could not be processed)."
+msgstr "No se pudo estimar el ahorro (no se pudo procesar la muestra)."
+
+#: i18n.php:96
+msgid "The scan compares the files in the media library byte by byte and lists identical copies, TIF files that have a WebP with the same name, and suspected duplicates. Merging keeps one image, points all links and featured images to it, and moves the other copies to the backup folder. Nothing is deleted permanently until you delete the backups."
+msgstr "Los duplicados se buscan comparando los archivos de la biblioteca de medios byte a byte; se muestran las copias idénticas, los archivos TIF que tienen un WebP con el mismo nombre y los posibles duplicados. Al combinar, se conserva una imagen, se redirigen a ella todos los enlaces y las imágenes destacadas, y las demás copias se mueven a la carpeta de copias de seguridad. Nada se elimina de forma permanente hasta que usted borre las copias de seguridad."
+
+#: trait-tgi-dups.php:318
+msgid "The selected group is not in the scan report. Run the scan again."
+msgstr "El grupo seleccionado no figura en el informe del análisis. Ejecute el análisis de nuevo."
+
+#: i18n.php:135
+msgid "The server does not support WebP (GD or Imagick with WebP is required). Conversion is not possible."
+msgstr "El servidor no admite WebP (se necesita GD o Imagick con WebP). La conversión no es posible."
+
+#: tugak-image-converter.php:1088
+msgid "The server does not support WebP (GD or Imagick with WebP)."
+msgstr "El servidor no admite WebP (GD o Imagick con WebP)."
+
+#: tugak-image-converter.php:1264
+msgid "The server is busy, so the plugin is running slower to avoid overloading it. The run continues."
+msgstr "El servidor está ocupado, por lo que el plugin va más despacio para no sobrecargarlo. La ejecución continúa."
+
+#: i18n.php:213
+msgid "The server isn't responding right now. Progress is saved on the server—click “Resume” once things settle down."
+msgstr "El servidor no responde ahora mismo. El progreso está guardado en el servidor; pulse “Continuar” cuando se calme."
+
+#: tugak-image-converter.php:1085 class-tgi-backup.php:329 class-tgi-backup.php:449
+msgid "The uploads folder is not available."
+msgstr "La carpeta uploads no está disponible."
+
+#: tugak-image-converter.php:1172
+msgid "There are no backups to delete."
+msgstr "No hay copias que borrar."
+
+#: tugak-image-converter.php:1166
+msgid "There are no merged duplicates."
+msgstr "No hay duplicados combinados."
+
+#: tugak-image-converter.php:1146
+msgid "There are no originals waiting for the cleanup to be finished."
+msgstr "No hay originales pendientes de terminar la limpieza."
+
+#: trait-tgi-dups.php:397
+msgid "There is nothing to merge in the selected groups."
+msgstr "No hay nada que combinar en los grupos seleccionados."
+
+#: tugak-image-converter.php:1140
+msgid "There is nothing to roll back."
+msgstr "No hay nada que revertir."
+
+#: tugak-image-converter.php:2009
+#, php-format
+msgid "These folders or files could not be read, so links in them were not checked: %s"
+msgstr "Estas carpetas o archivos no se pudieron leer, por eso no se comprobaron los enlaces que contienen: %s"
+
+#: i18n.php:291
+msgid "This plugin is free. If it saved you time and you would like to support its further development, you can do so through Ko-fi. Thank you."
+msgstr "Este plugin es gratuito. Si le ha ahorrado tiempo y desea apoyar su desarrollo, puede hacerlo a través de Ko-fi. Gracias."
+
+#: i18n.php:196
+msgid "Tidying original files"
+msgstr "Ordenando los archivos originales"
+
+#: i18n.php:295
+msgid "Tugak Image Converter safely converts images on your site to WebP with adjustable output quality and updates links in the database. If anything doesn't go as planned, the built-in rollback can undo the changes. Thank you for using the plugin. Amarantine"
+msgstr "Tugak Image Converter convierte de forma segura las imágenes de su sitio web a WebP con calidad ajustable y actualiza los enlaces en la base de datos. Si algo no sale como esperaba, la reversión integrada puede deshacer los cambios. Gracias por usar el plugin. Amarantine"
+
+#: tugak-image-converter.php:1383
+#, php-format
+msgid "Undo finished. Restored: %1$d, cannot be restored: %2$d. Links in posts stay on the kept image."
+msgstr "Deshacer finalizado. Restaurados: %1$d, no se pueden restaurar: %2$d. Los enlaces en las entradas permanecen en la imagen conservada."
+
+#: i18n.php:100 i18n.php:119
+msgid "Undo merges"
+msgstr "Deshacer combinaciones"
+
+#: i18n.php:177
+msgid "Unfinished job"
+msgstr "Tarea sin terminar"
+
+#: class-tgi-backup.php:401
+msgid "Unknown backup phase."
+msgstr "Fase de copia desconocida."
+
+#: i18n.php:125
+msgid "Updating image IDs in content"
+msgstr "Actualizando los ID de imagen en el contenido"
+
+#: i18n.php:285
+msgid "Version"
+msgstr "Versión"
+
+#: i18n.php:132
+msgid "Waiting for conversion"
+msgstr "Pendientes de conversión"
+
+#: i18n.php:147
+msgid "WebP quality (10–100)"
+msgstr "Calidad WebP (10–100)"
+
+#: tugak-image-converter.php:1708
+msgid "WebP would not be smaller than the original"
+msgstr "el WebP no sería más pequeño que el original"
+
+#: i18n.php:284
+msgid "Website"
+msgstr "Sitio web"
+
+#: i18n.php:220
+msgid "Where the ZIP is stored"
+msgstr "Dónde se guarda el ZIP"
+
+#: i18n.php:159
+msgid "Where the originals backup lives"
+msgstr "Dónde se guarda la copia de los originales"
+
+#: i18n.php:274
+msgid "While the plugin is not active, the old addresses of pictures do not redirect."
+msgstr "Mientras el plugin no esté activo, las direcciones antiguas de las imágenes no redirigen."
+
+#: i18n.php:265
+msgid "Work intensity"
+msgstr "Intensidad de trabajo"
+
+#: class-tgi-backup.php:125 class-tgi-zip.php:78
+msgid "Writing to disk failed (disk full?)."
+msgstr "Falló la escritura en el disco (¿disco lleno?)."
+
+#: i18n.php:202
+msgid "You chose PERMANENT deletion of originals with no rollback. Type DELETE to confirm:"
+msgstr "Ha elegido el borrado PERMANENTE de los originales sin posibilidad de reversión. Escriba BORRAR para confirmar:"
+
+#: i18n.php:275
+msgid "ZIP backups made by older versions can contain the whole database, including personal data and encrypted passwords. If you do not need them, delete them before you uninstall the plugin."
+msgstr "Las copias ZIP creadas con versiones anteriores pueden contener toda la base de datos, incluidos datos personales y contraseñas cifradas. Si no las necesita, elimínelas antes de desinstalar el plugin."
+
+#: class-tgi-backup.php:920
+msgid "ZIP verification failed (image count mismatch), the backup was not completed."
+msgstr "Falló la verificación del ZIP (el número de imágenes no coincide), la copia no se completó."
+
+#: class-tgi-backup.php:906 class-tgi-backup.php:910
+msgid "ZIP verification failed, the backup was not completed."
+msgstr "Falló la verificación del ZIP, la copia no se completó."
+
+#: tugak-image-converter.php:1582
+#, php-format
+msgid "already processed (%s)"
+msgstr "ya procesada (%s)"
+
+#: tugak-image-converter.php:1601
+msgid "animated PNG (APNG)"
+msgstr "PNG animado (APNG)"
+
+#: tugak-image-converter.php:1712
+msgid "could not rename the temporary file"
+msgstr "no se pudo renombrar el archivo temporal"
+
+#: tugak-image-converter.php:1669
+#, php-format
+msgid "could not rotate by EXIF: %s"
+msgstr "no se pudo girar según EXIF: %s"
+
+#: i18n.php:190
+msgid "done {a}, skipped {b}, errors {c}"
+msgstr "hechas {a}, omitidas {b}, errores {c}"
+
+#: tugak-image-converter.php:1513
+#, php-format
+msgid "exception: %s"
+msgstr "excepción: %s"
+
+#: tugak-image-converter.php:1590
+msgid "external or invalid file"
+msgstr "archivo externo o no válido"
+
+#: tugak-image-converter.php:1606
+#, php-format
+msgid "image too large (%1$s×%2$s)"
+msgstr "imagen demasiado grande (%1$s×%2$s)"
+
+#: i18n.php:134
+msgid "images"
+msgstr "imágenes"
+
+#: i18n.php:111
+msgid "kept"
+msgstr "se conserva"
+
+#: tugak-image-converter.php:1741
+msgid "metadata generation failed, the image was restored to its original state"
+msgstr "falló la generación de metadatos, la imagen se restauró a su estado original"
+
+#: tugak-image-converter.php:1586
+msgid "not a JPG/PNG"
+msgstr "no es JPG/PNG"
+
+#: tugak-image-converter.php:1612
+#, php-format
+msgid "not enough memory for the image %1$s×%2$s"
+msgstr "memoria insuficiente para la imagen %1$s×%2$s"
+
+#: tugak-image-converter.php:1680
+#, php-format
+msgid "resize: %s"
+msgstr "redimensionado: %s"
+
+#: tugak-image-converter.php:1694
+#, php-format
+msgid "saving WebP: %s"
+msgstr "guardado de WebP: %s"
+
+#: tugak-image-converter.php:1688
+#, php-format
+msgid "size %1$d×%2$d exceeds the WebP format limit (16383 px per side)"
+msgstr "el tamaño %1$d×%2$d supera el límite del formato WebP (16383 px por lado)"
+
+#: tugak-image-converter.php:1704
+#, php-format
+msgid "the WebP output is invalid (size/type mismatch; expected %1$d×%2$d, output %3$s, source %4$s)"
+msgstr "la salida WebP no es válida (no coinciden tamaño/tipo; esperado %1$d×%2$d, salida %3$s, origen %4$s)"
+
+#: tugak-image-converter.php:1594
+msgid "the file does not exist on disk or is outside uploads"
+msgstr "el archivo no existe en el disco o está fuera de uploads"
+
+#: tugak-image-converter.php:1642
+msgid "the folder for WebP files could not be created"
+msgstr "no se pudo crear la carpeta para los archivos WebP"
+
+#: tugak-image-converter.php:1768
+msgid "the new file was not found after generating metadata, rolled back"
+msgstr "no se encontró el archivo nuevo tras generar los metadatos, revertido"
+
+#: i18n.php:112
+msgid "to be removed"
+msgstr "se eliminará"
+
+#: i18n.php:216
+msgid "unknown"
+msgstr "desconocido"
+
+#: i18n.php:215
+msgid "unknown error"
+msgstr "error desconocido"
+
+#: tugak-image-converter.php:1704
+msgid "unreadable"
+msgstr "ilegible"
+
+#: tugak-image-converter.php:1598
+msgid "unreadable or corrupted image"
+msgstr "imagen ilegible o dañada"
+
+#: i18n.php:236
+msgid "{n} images"
+msgstr "{n} imágenes"

@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Tugak Suite 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Tugak SEO"
+msgstr ""
+
+msgid "Titles, schema, sitemaps, redirects and 404 monitoring."
+msgstr ""
+
+msgid "Tugak Image Converter"
+msgstr ""
+
+msgid "Convert JPG and PNG images to WebP."
+msgstr ""
+
+msgid "Tugak Slider"
+msgstr ""
+
+msgid "Responsive slider with swipe and dot navigation."
+msgstr ""
+
+msgid "Tugak SEO Pro"
+msgstr ""
+
+msgid "Advanced SEO tools for professionals."
+msgstr ""
+
+msgid "Tugak Font Converter"
+msgstr ""
+
+msgid "Convert fonts to WOFF2 and upload them safely."
+msgstr ""
+
+msgid "Tugak Cursor"
+msgstr ""
+
+msgid "Custom cursor with shapes, images and filters."
+msgstr ""
+
+msgid "Tugak Posts"
+msgstr ""
+
+msgid "Editorial list of posts with a shortcode."
+msgstr ""
+
+msgid "Tugak Posts Pro"
+msgstr ""
+
+msgid "More layout and appearance options for Tugak Posts."
+msgstr ""
+
+msgid "Tugak Ticker"
+msgstr ""
+
+msgid "News ticker from your posts and RSS feeds."
+msgstr ""
+
+msgid "Tugak Safe SVG"
+msgstr ""
+
+msgid "Safe SVG uploads with sanitizing."
+msgstr ""
+
+msgid "Tugak Newsletter"
+msgstr ""
+
+msgid "Signup forms, double opt-in and an email editor."
+msgstr ""
+
+msgid "Tugak Speed"
+msgstr ""
+
+msgid "Loads the main picture of the front page first and leaves off-screen pictures for later."
+msgstr ""
+
+msgid "Tugak Debug Log"
+msgstr ""
+
+msgid "Read, search, download and empty debug.log without FTP."
+msgstr ""
+
+msgid "Media manager"
+msgstr ""
+
+msgid "Media library tools for editors."
+msgstr ""
+
+msgid "Tugak"
+msgstr ""
+
+msgid "Tugak Suite"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "You do not have permission to view this page."
+msgstr ""
+
+msgid "Sort alphabetically"
+msgstr ""
+
+msgid "Sort by name length"
+msgstr ""
+
+msgid "One admin for the whole family."
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Web: %1$s · Bug reports: %2$s"
+msgstr ""
+
+msgid "Planned"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Deactivate"
+msgstr ""
+
+msgid "Activate"
+msgstr ""
+
+msgid "Uninstall"
+msgstr ""
+
+msgid "Install from WordPress.org"
+msgstr ""
+
+msgid "View on WordPress.org"
+msgstr ""
+
+msgid "Get Pro"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Uninstall %s?"
+msgstr ""
+
+msgid "The plugin files will be removed from the website. The plugin decides which of its settings and data go with them. WordPress will ask you to confirm once more."
+msgstr ""
+
+msgid "The plugin files will be removed from the whole network. Every site decides by its own choice whether its plugin data goes too."
+msgstr ""
+
+msgid "The plugin files will be removed from the website and its data will be deleted for good."
+msgstr ""
+
+msgid "The plugin files will be removed from the website. Its data stays and a new installation finds it."
+msgstr ""
+
+msgid "WordPress will ask you to confirm once more and will write that the data is deleted too. It says so about every plugin that cleans up after itself; the choice in the plugin settings applies."
+msgstr ""
+
+msgid "To change this, activate the plugin and open the card Plugin data in its settings."
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
